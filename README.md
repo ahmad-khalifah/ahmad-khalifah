@@ -3,7 +3,7 @@
 
 I bridge the gap between engineering execution and business operations. I specialize in translating complex business requirements into functional digital products, managing real-time data pipelines, and structuring operational workflows in the transport and tech sectors.
 
-## 🛠 Core Competencies & Tech Stack
+##  Core Competencies & Tech Stack
 * **Product & Ops:** Agile Management, Technical Scoping, MVP Development, Fleet Operations
 * **Engineering:** JavaScript (ES6+), React Native, Expo, Vanilla JS, HTML5, CSS3
 * **Data & Integration:** WebSocket APIs, Base64 Data Streaming, JSON Payload Handling
